@@ -2,7 +2,7 @@ Test Tags Assignment
 
 1. What is the use of Test Tags in Playwright ?
 
-Test Tags Use to execute the run for Smoke, Sanity & Regression Tastings
+Test tags are use to execute the run for Smoke, Sanity & Regression Testings
 
 2. What is the terminal command to list only sanity test file?
 

@@ -1,0 +1,17 @@
+Test Tags Assignment
+
+1. What is the use of Test Tags in Playwright ?
+
+Test Tags Use to execute the Test for Smoke, Sanity & Regression Tastings
+
+2. What is the terminal command to list only sanity test file?
+
+npx playwright test --grep "@sanity"
+
+How will u run both sanity and smoke test cases only ?
+
+test('Verify home Page', {tag:["@sanity","@smoke"]}, async () => {
+    console.log("Home Page Test")
+});
+
+npx playwright test --grep "(?=.*@sanity)(?=.*@smoke)"   
